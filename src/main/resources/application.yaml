@@ -1,0 +1,39 @@
+spring:
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/client_dev
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    properties:
+      hibernate:
+        enable_lazy_load_no_trans: true
+        generate_statistics: false
+
+  jackson:
+    serialization:
+      fail-on-empty-beans: false
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+    clean-disabled: false
+    clean-on-validation-error: true
+    validate-on-migrate: false
+
+aws:
+  accessKey: AKIAZ6PFZYU6BCVADB6M
+  secretKey: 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
+  region: us-east-2
+  s3:
+    bucket: david.juliao-profile
+
+logging:
+  level:
+    org.flywaydb: DEBUG
+    org.hibernate: ERROR
+
+

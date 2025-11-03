@@ -1,0 +1,3 @@
+CREATE EXTENSION IF NOT EXISTS "pgcrypto";
+
+ALTER TABLE client_profile ADD uuid VARCHAR(36) NOT NULL;
