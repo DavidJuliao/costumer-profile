@@ -25,8 +25,8 @@ spring:
     validate-on-migrate: false
 
 aws:
-  accessKey: AKIAZ6PFZYU6BCVADB6M
-  secretKey: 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
+  accessKey: $KEY
+  secretKey: $SECRET
   region: us-east-2
   s3:
     bucket: david.juliao-profile
